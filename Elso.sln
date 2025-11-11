@@ -1,0 +1,45 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elso", "Elso\Elso.csproj", "{5F955C9E-C446-31EA-9B4E-056DD7151F3C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elso.Android", "Elso.Android\Elso.Android.csproj", "{35190652-3266-9F18-F456-F6F173A86C49}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Elso.Desktop", "Elso.Desktop\Elso.Desktop.csproj", "{FF961526-565F-F40D-1A41-0096055FBA53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "elsoo", "elsoo\elsoo.csproj", "{F0C9792E-2C11-4B54-812E-97C60B4AD951}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5F955C9E-C446-31EA-9B4E-056DD7151F3C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F955C9E-C446-31EA-9B4E-056DD7151F3C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F955C9E-C446-31EA-9B4E-056DD7151F3C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F955C9E-C446-31EA-9B4E-056DD7151F3C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35190652-3266-9F18-F456-F6F173A86C49}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{FF961526-565F-F40D-1A41-0096055FBA53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF961526-565F-F40D-1A41-0096055FBA53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF961526-565F-F40D-1A41-0096055FBA53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF961526-565F-F40D-1A41-0096055FBA53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F0C9792E-2C11-4B54-812E-97C60B4AD951}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0C9792E-2C11-4B54-812E-97C60B4AD951}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0C9792E-2C11-4B54-812E-97C60B4AD951}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0C9792E-2C11-4B54-812E-97C60B4AD951}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {27903D3D-394C-4B84-81A1-CDD59C6E12EA}
+	EndGlobalSection
+EndGlobal

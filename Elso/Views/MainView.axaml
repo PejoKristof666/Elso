@@ -1,0 +1,67 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="clr-namespace:Elso.ViewModels"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Elso.Views.MainView"
+             x:DataType="vm:MainViewModel">
+  <Design.DataContext>
+    <!-- This only sets the DataContext for the previewer in an IDE,
+         to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+    <vm:MainViewModel />
+  </Design.DataContext>
+
+ <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Strength" Grid.Column="0" Grid.Row="0"/>
+        <Slider Value="{Binding Str}" Grid.Column="1" Grid.Row="0" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Str}" Grid.Column="2" Grid.Row="0"/>
+
+        <Label Content="Dexterity" Grid.Column="0" Grid.Row="1"/>
+        <Slider Value="{Binding Dex}" Grid.Column="1" Grid.Row="1" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Dex}" Grid.Column="2" Grid.Row="1"/>
+
+        <Label Content="Constitution" Grid.Column="0" Grid.Row="2"/>
+        <Slider Value="{Binding Con}" Grid.Column="1" Grid.Row="2" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Con}" Grid.Column="2" Grid.Row="2"/>
+
+        <Label Content="Intelligence" Grid.Column="0" Grid.Row="3"/>
+        <Slider Value="{Binding Int}" Grid.Column="1" Grid.Row="3" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Int}" Grid.Column="2" Grid.Row="3"/>
+
+        <Label Content="Wisdom" Grid.Column="0" Grid.Row="4"/>
+        <Slider Value="{Binding Wis}" Grid.Column="1" Grid.Row="4" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Wis}" Grid.Column="2" Grid.Row="4"/>
+
+        <Label Content="Charisma" Grid.Column="0" Grid.Row="5"/>
+        <Slider Value="{Binding Cha}" Grid.Column="1" Grid.Row="5" Minimum="0" Maximum="100"/>
+        <Label Content="{Binding Cha}" Grid.Column="2" Grid.Row="5"/>
+
+        <Button Content="Create new Character" Grid.Column="1" Grid.Row="6" Command="{Binding NewCharacterCommand}"/>
+
+        <Image Grid.Column="3" Grid.Row="1" Grid.ColumnSpan="3" Grid.RowSpan="3" Source="{Binding Img}"/>
+
+        <Button Content="1" Grid.Column="3" Grid.Row="5" Command="{Binding ChooseImageCommand}" CommandParameter="1"/>
+        <Button Content="2" Grid.Column="4" Grid.Row="5" Command="{Binding ChooseImageCommand}" CommandParameter="2"/>
+        <Button Content="3" Grid.Column="5" Grid.Row="5" Command="{Binding ChooseImageCommand}" CommandParameter="3"/>
+
+    </Grid>
+</UserControl>
